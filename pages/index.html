@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Goodhome">
+    <meta name="description" content="Goodhome is a real estate website developed by Kevin Nduka">
+    <title>Goodhome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/bootstrap-5.3.3-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../css/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script src="https://kit.fontawesome.com/d3dd2cd18a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- Header Section starts here -->
+    <header>
+        <div class="background"></div>
+        <div class="navbar">
+            <nav class="container px-5">
+                <div class="brand">
+                    <a href="#">
+                        <img src="../assets/images/goodhome-logo.webp" alt="Goodhome Logo">
+                    </a>
+
+                    <ul class="nav-links">
+                        <li>
+                            <a href="#">About</a>
+                        </li>
+                        <li>
+                            <a href="#">Properties</a>
+                        </li>
+                        <li>
+                            <a href="#">Services</a>
+                        </li>
+                        <li>
+                            <a href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="form">
+                    <div class="login">
+                        <a href="#">
+                            <i class="fa-regular fa-user"></i>
+                            Login
+                        </a>
+                    </div>
+
+                    <div class="listing">
+                        <a href="#">
+                            Submit Listing
+                            <i class="fa-solid fa-square-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu-btn" id="menu-btn">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </nav>
+        </div>
+
+        <div class="banner">
+            <div class="intro">
+                <h2>Find Your Dream House</h2>
+
+                <p>We are glad to have you around. Feel free to browse our website, your dream home is waiting for you.
+                </p>
+            </div>
+
+            <div class="discover">
+                <div class="select">
+                    <button class="active">For Sale</button>
+                    <button>For Rent</button>
+                </div>
+                <div class="search_bar">
+                    <form action="" class="search_input_group">
+                        <div class="search_input">
+                            <label for="keyword">Keyword</label>
+                            <input type="text" class="search-input" id="keyword">
+                        </div>
+                        <div class="search_input">
+                            <label for="property_type">Property Type</label>
+                            <select name="property_type" id="property_type" class="search-input">
+                                <option value="">Property Type</option>
+                                <option value="Apartment">Apartment</option>
+                                <option value="Condominium">Condominium</option>
+                                <option value="Bungalow">Bungalow</option>
+                                <option value="Townhouse">Townhouse</option>
+                                <option value="Villa">Villa</option>
+                                <option value="Penthouse">Penthouse</option>
+                            </select>
+                        </div>
+                        <div class="search_input">
+                            <label for="location">Location</label>
+                            <input type="text" class="search-input" id="location">
+                        </div>
+                        <div class="search_input">
+                            <label for="location"></label>
+                            <button class="search-btn">Find My Home</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header section ends here -->
+
+    <main>
+        <!-- Featured propertied starts here -->
+        <section class="featured-properties mt-5">
+            <div class="container">
+                <div class="title-container" data-aos="fade-up" data-aos-duration="2000">
+                    <p class="subtitle">Featured Properties</p>
+                    <h2 class="title">Discover Beautiful Houses Just For You</h2>
+                </div>
+
+                <div class="content">
+                    <div class="featured-properties-menu">
+                        <ul class="featured-properties-list list-unstyled d-flex gap-4 justify-content-center fw-bold"
+                            data-aos="fade-up" data-aos-duration="2000">
+                            <li>
+                                <button class="active" data-tab="tab-1">View All</button>
+                            </li>
+                            <li>
+                                <button data-tab="tab-2">Apartments</button>
+                            </li>
+                            <li>
+                                <button data-tab="tab-3">Villas</button>
+                            </li>
+                            <li>
+                                <button data-tab="tab-4">Houses</button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="featured-tab active" id="tab-1" data-aos="fade-up" data-aos-duration="2000">
+                        <div class="featured-properties-content my-5">
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/house.jpg" alt="Mediterranean style villa"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Mediterranean style villa</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 4</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$54800.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/contemporary.jpg" alt="Contemporary Retreat"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Contemporary Retreat</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 4</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$44700.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/apartment.jpg" alt="Downtown Apartment"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Downtown Apartment</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 2</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 1</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 1k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$8000.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/haven_house.jpg" alt="Haven Villa" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Haven Villa</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 4</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 3</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$68000.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/cottage.jpg" alt="Charming Cottage" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#"><h5>Charming Cottage</h5></a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 2</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 2k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$38000.00</h6>
+                                    </div>
+                                </div>
+                            </div> -->
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/loft.jpg" alt="Modern Loft" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Modern Loft</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 2</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 2</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 1k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$29500.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/townhouse.jpg" alt="Suburban Townhouse"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Suburban Townhouse</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 4</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 3</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$75500.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-tab" id="tab-2" data-aos="fade-up" data-aos-duration="2000">
+                        <div class="featured-properties-content my-5">
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/apartment.jpg" alt="Downtown Apartment"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Downtown Apartment</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 2</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 1</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 1k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$8000.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/loft.jpg" alt="Modern Loft" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Modern Loft</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 2</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 2</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 1k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$29500.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-tab" id="tab-3" data-aos="fade-up" data-aos-duration="2000">
+                        <div class="featured-properties-content my-5">
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/house.jpg" alt="Mediterranean style villa"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Mediterranean style villa</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 4</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$54800.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/contemporary.jpg" alt="Contemporary Retreat"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Contemporary Retreat</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 4</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$44700.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/haven_house.jpg" alt="Haven Villa" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Haven Villa</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 4</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 3</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$68000.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-tab" id="tab-4" data-aos="fade-up" data-aos-duration="2000">
+                        <div class="featured-properties-content my-5">
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/cottage.jpg" alt="Charming Cottage" class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Charming Cottage</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 3</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 2</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 2k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$38000.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="property-card">
+                                <div class="property-card-img-top">
+                                    <img src="../assets/images/townhouse.jpg" alt="Suburban Townhouse"
+                                        class="property-img">
+                                </div>
+                                <div class="property-card-body">
+                                    <a href="#">
+                                        <h5>Suburban Townhouse</h5>
+                                    </a>
+                                    <ul class="property-featured-lists">
+                                        <li><i class="fa-solid fa-bed"></i> Beds: 4</li>
+                                        <li><i class="fa-solid fa-bath"></i> Baths: 3</li>
+                                        <li><i class="fa-solid fa-expand"></i> Sqft: 3k</li>
+                                    </ul>
+                                    <div class="property-price">
+                                        <h6>$75500.00</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Featured propertied=s ends here -->
+
+        <!-- Services Section starts here -->
+        <section class="services-section mt-5 container">
+            <div class="services-container">
+                <div class="title-container" data-aos="fade-left" data-aos-duration="2000">
+                    <p class="subtitle">Our Services</p>
+                    <h2 class="title">What We Offer</h2>
+                </div>
+
+                <div class="services-content my-5">
+                    <div class="services-row mt-5" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="services-col">
+                            <div class="img-container">
+                                <img src="../assets/images/services-1.jpeg" class="img-fluid" alt="service">
+                            </div>
+                        </div>
+                        <div class="services-col">
+                            <div class="text-container">
+                                <h4>Buy A New Home</h4>
+                                <p class="sub-text">Simplify your home-buying journey with expert guidance.</p>
+                                <p class="text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis, quo
+                                    quaerat magni, vitae doloremque quas culpa rem molestiae inventore quia atque
+                                    consectetur! Libero voluptate aperiam autem, nihil cum neque ducimus.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="services-row mt-5" data-aos="fade-left" data-aos-duration="2000">
+                        <div class="services-col">
+                            <div class="img-container">
+                                <img src="../assets/images/services-2.jpg" class="img-fluid" alt="service">
+                            </div>
+                        </div>
+                        <div class="services-col">
+                            <div class="text-container">
+                                <h4>Sell a Home</h4>
+                                <p class="sub-text">Get the best value for your property with our proven strategies.</p>
+                                <p class="text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis, quo
+                                    quaerat magni, vitae doloremque quas culpa rem molestiae inventore quia atque
+                                    consectetur! Libero voluptate aperiam autem, nihil cum neque ducimus.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="services-row mt-5" data-aos="fade-right" data-aos-duration="2000">
+                        <div class="services-col">
+                            <div class="img-container">
+                                <img src="../assets/images/services-3.jpg" class="img-fluid" alt="service">
+                            </div>
+                        </div>
+                        <div class="services-col">
+                            <div class="text-container">
+                                <h4>Rent a Home</h4>
+                                <p class="sub-text">Find rental properties that feel like home.</p>
+                                <p class="text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis, quo
+                                    quaerat magni, vitae doloremque quas culpa rem molestiae inventore quia atque
+                                    consectetur! Libero voluptate aperiam autem, nihil cum neque ducimus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section ends here -->
+
+        <!-- Cites section starts here -->
+        <section class="cites-section mt-5">
+            <div class="cites-container">
+                <div class="title-container" data-aos="zoom-dowm">
+                    <p class="subtitle">Explore Cities</p>
+                    <h2 class="title">Discover the Best Locations to Call Home.</h2>
+                </div>
+            </div>
+
+            <div class="cites-content-container">
+                <div class="swiper citiesSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (1).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>Kuala Lumpur</h4>
+                                    <p>50 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (6).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>New York City</h4>
+                                    <p>250 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (8).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>Toronto</h4>
+                                    <p>225 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (2).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>Copenhagen</h4>
+                                    <p>100 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (7).jpeg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>London</h4>
+                                    <p>125 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (5).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>Berlin</h4>
+                                    <p>225 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="cites-card">
+                                <div class="img-container">
+                                    <img src="../assets/images/cities (9).jpg" alt="city">
+                                </div>
+                                <div class="text-container">
+                                    <h4>Chicago</h4>
+                                    <p>175 Properties</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Cites section ends here -->
+
+        <!-- About section starts here -->
+        <section class="about-section mt-5">
+            <div class="about-container">
+                <div class="title-container" data-aos="zoom-in-up">
+                    <p class="subtitle">About Us</p>
+                    <h2 class="title">Your Trusted Partner in Real Estate</h2>
+                </div>
+
+                <div class="content-container">
+                    <div class="about-col">
+                        <div class="img-container">
+                            <img src="../assets/images/neighborhood.jpg" alt="about">
+                        </div>
+                    </div>
+
+                    <div class="about-col">
+                        <div class="text-container">
+                            <p class="desc">At Goodhome, we are dedicated to helping you find the perfect place to call
+                                home.With years of experience in the real estate market, our team specializes in buying,
+                                selling and renting properties tailored to meet your unique needs. We pride ourselves on
+                                delivering exceptional service., transparency and expert guidance throughout your real
+                                estate journey.</p>
+
+                            <p class="content">Whether you're searching for your dream home, looking to sell at the best
+                                value or seeking an ideal rental, we are here to make the process seamless and
+                                stress-free. Let us turn your property goals into reality.</p>
+
+                            <blockquote>"Your Home. Your Future. Our Commitment."</blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About section ends here -->
+
+        <!-- Testimonial section starts here -->
+        <section class="testimonial-section mt-5">
+            <div class="testimonial-container">
+                <div class="title-container" data-aos="zoom-in-right" data-aos-duration="2000">
+                    <p class="subtitle">Our Testimonials</p>
+                    <h2 class="title">What Our Clients Say</h2>
+                </div>
+
+                <div class="content-container">
+                    <div class="swiper testimonialSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="top">
+                                        <i class="fa-solid fa-quote-right"></i>
+                                    </div>
+                                    <div class="center">
+                                        <h5>"We found our home within weeks, the team was amazing!"</h5>
+                                    </div>
+                                    <div class="bottom">
+                                        <div class="bottom-row">
+                                            <div class="bottom-col">
+                                                <div class="img-container">
+                                                    <img src="../assets/images/review.jpg" alt="reviewer">
+                                                </div>
+                                            </div>
+                                            <div class="bottom-col">
+                                                <h6>Nate & Amy</h6>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="top">
+                                        <i class="fa-solid fa-quote-right"></i>
+                                    </div>
+                                    <div class="center">
+                                        <h5>"Selling my property was seamless thanks to their expertise."</h5>
+                                    </div>
+                                    <div class="bottom">
+                                        <div class="bottom-row">
+                                            <div class="bottom-col">
+                                                <div class="img-container">
+                                                    <img src="../assets/images/review_1.webp" alt="reviewer">
+                                                </div>
+                                            </div>
+                                            <div class="bottom-col">
+                                                <h6>Elizabeth</h6>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="top">
+                                        <i class="fa-solid fa-quote-right"></i>
+                                    </div>
+                                    <div class="center">
+                                        <h5>"I found the perfect rental property in no time!"</h5>
+                                    </div>
+                                    <div class="bottom">
+                                        <div class="bottom-row">
+                                            <div class="bottom-col">
+                                                <div class="img-container">
+                                                    <img src="../assets/images/review_3.webp" alt="reviewer">
+                                                </div>
+                                            </div>
+                                            <div class="bottom-col">
+                                                <h6>Elias M.</h6>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonial section ends here -->
+
+        <!-- Contact section starts here -->
+        <section class="contact-section mt-5">
+            <div class="contact-container container">
+                <div class="contact-col">
+                    <div class="title-container text-start" data-aos="fade-in" data-aos-duration="2000">
+                        <p class="subtitle">Contact Us</p>
+                        <h2 class="title">Get In Touch With Us Today!</h2>
+                    </div>
+                    <div class="contact-form-container">
+                        <form action="#">
+                            <div class="input-row">
+                                <label for="name">Name</label>
+                                <input type="text" name="name" placeholder="Enter Your Name...">
+                            </div>
+
+                            <div class="input-row">
+                                <label for="email">Email</label>
+                                <input type="text" name="email" placeholder="Enter Your Email...">
+                            </div>
+
+                            <div class="input-row">
+                                <label for="phone">Phone No</label>
+                                <input type="text" name="phone" placeholder="Enter Your Phone Number...">
+                            </div>
+
+                            <div class="input-row">
+                                <label for="message">Message</label>
+                                <textarea name="message" placeholder="Leave a Message..."></textarea>
+                            </div>
+
+                            <button type="submit" class="contact-btn">Submit</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contact-col">
+                    <div class="title-container text-start info" style="padding-left: 30px;" data-aos="fade-in"
+                        data-aos-duration="2000">
+                        <p class="subtitle">More Info</p>
+                        <h2 class="title">More Info About Us</h2>
+                    </div>
+                    <div class="contact-info">
+                        <ul class="contact-info-list">
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-data">
+                                    <h6>+234 701 579 6524</h6>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-data">
+                                    <h6>kevinduka3@gmail.com</h6>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-data">
+                                    <h6>14, Martins Street, City, State, ZIP</h6>
+                                </div>
+                            </li>
+                        </ul>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15239.394161693795!2d3.4123719946916102!3d6.429949796977155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf52dc0328169%3A0x7885a1a33689a576!2sVictoria%20Island%2C%20Lagos%20106104%2C%20Lagos!5e1!3m2!1sen!2sng!4v1762724236878!5m2!1sen!2sng"
+                            class="map" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact section ends here -->
+
+        <!-- Team section starts here -->
+        <section class="team-section mt-5">
+            <div class="team-container container">
+                <div class="title-container" data-aos="fade-down-left" data-aos-duration="2000">
+                    <p class="subtitle">Our Team</p>
+                    <h2 class="title">Meet The Experts Behind Your Real Estate Journey</h2>
+                </div>
+                <div class="contact-info">
+                    <div class="team-row">
+                        <div class="team-col">
+                            <div class="img-container">
+                                <img src="../assets/images/agent (1).jpg" alt="Team">
+                            </div>
+                            <div class="text-container">
+                                <h4>John Smith</h4>
+                                <p>Founder & Real Estate Specialist</p>
+                            </div>
+                        </div>
+
+                        <div class="team-col">
+                            <div class="img-container">
+                                <img src="../assets/images/agent (2).jpg" alt="Team">
+                            </div>
+                            <div class="text-container">
+                                <h4>Elizabeth Monroe</h4>
+                                <p>Client Relations Manager</p>
+                            </div>
+                        </div>
+
+                        <div class="team-col">
+                            <div class="img-container">
+                                <img src="../assets/images/agent (3).jpg" alt="Team">
+                            </div>
+                            <div class="text-container">
+                                <h4>Jane Brown</h4>
+                                <p>Property Consultant</p>
+                            </div>
+                        </div>
+
+                        <div class="team-col">
+                            <div class="img-container">
+                                <img src="../assets/images/agent (4).jpg" alt="Team">
+                            </div>
+                            <div class="text-container">
+                                <h4>Lisa Bennet</h4>
+                                <p>Marketing Expert</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Team section ends here -->
+
+        <!-- Brand section starts here -->
+        <section class="brand-section mt-5">
+            <div class="brand-container container">
+                <div class="title-container" data-aos="fade-up-left" data-aos-duration="2000">
+                    <h2 class="title">Trusted By Over 150+ Major Companies</h2>
+                </div>
+
+                <div class="content-container my-5">
+                    <div class="swiper brandSwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_1.png" alt="Client">
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_2.png" alt="Client">
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_3.png" alt="Client">
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_4.png" alt="Client">
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_5.png" alt="Client">
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="img-container">
+                                    <img src="../assets/images/brand_6.png" alt="Client">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Brand section ends here -->
+    </main>
+
+    <footer>
+        <div class="footer-container container">
+            <div class="footer-nav-container">
+                <ul class="nav-list-container">
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">About</a>
+                    </li>
+                    <li>
+                        <a href="#">Properties</a>
+                    </li>
+                    <li>
+                        <a href="#">Services</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="copyright-container">
+                <p> 2025 &copy; Nduka Kevin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="../js/aos.js"></script>
+    <script src="../assets/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
